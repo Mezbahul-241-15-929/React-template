@@ -1,0 +1,7 @@
+React router
+home
+navbar
+footer
+login
+register
+connect with firebase

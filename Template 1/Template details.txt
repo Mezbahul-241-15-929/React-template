@@ -1,0 +1,5 @@
+Header
+Footer
+Home section
+Login section no details
+Registration section with details
